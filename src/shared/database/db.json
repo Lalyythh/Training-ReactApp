@@ -1,0 +1,52 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "pname": "Laptop",
+      "pprice": 55000,
+      "pcompany": "HP"
+    },
+    {
+      "id": "3",
+      "pname": "Keyboard",
+      "pprice": 500,
+      "pcompany": "Dell"
+    },
+    {
+      "id": "4",
+      "pname": "Adaptor",
+      "pprice": 3000,
+      "pcompany": "Toshiba"
+    },
+    {
+      "id": "5",
+      "pname": "USB",
+      "pprice": 4000,
+      "pcompany": "Sony"
+    },
+    {
+      "id": "6",
+      "pname": "CPU",
+      "pprice": 7000,
+      "pcompany": "HP"
+    },
+    {
+      "id": "a3d0",
+      "pname": "Iphone",
+      "pprice": "150000",
+      "pcompany": "Apple"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "uid": "admin@gmail.com",
+      "upassword": "admin@123"
+    },
+    {
+      "id": "2",
+      "uid": "king@gmail.com",
+      "upassword": "king@123"
+    }
+  ]
+}

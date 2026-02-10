@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, hsl(184, 100%, 80%), hsl(164, 84%, 87%));
+  color: #333;
+  display: flex; /* Use Flexbox */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  min-height: 100vh; /* Full viewport height */
+}
+
+/* Main Container */
+.main-container {
+  display: flex;
+  flex-direction: column; /* Stack components vertically */
+  align-items: center; /* Center components horizontally */
+  justify-content: center; /* Center components vertically */
+  width: 100%;
+  max-width: 1200px; /* Optional: Limit the width of the content */
+  padding: 20px;
+  gap: 20px; /* Add spacing between components */
+}
+
+/* Header */
+header {
+  background-color: hsl(9, 100%, 1%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Make header span full width */
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+
+/* Body Styling */
+body {
+  font-family: 'Roboto', sans-serif; /* Updated font */
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, hsl(210, 78%, 85%), hsl(180, 62%, 80%)); /* Softer gradient */
+  color: #2c3e50; /* Darker text color for better readability */
+  display: flex; /* Use Flexbox */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  min-height: 100vh; /* Full viewport height */
+  line-height: 1.6; /* Better line spacing */
+}
+
+/* Main Container */
+.main-container {
+  display: flex;
+  flex-direction: column; /* Stack components vertically */
+  align-items: center; /* Center components horizontally */
+  justify-content: center; /* Center components vertically */
+  width: 100%;
+  max-width: 1200px; /* Optional: Limit the width of the content */
+  padding: 20px;
+  gap: 20px; /* Add spacing between components */
+  background: white; /* Add a white background for contrast */
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Header */
+header {
+  background-color: hsl(9, 100%, 20%); /* Slightly lighter background */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 2.5rem; /* Larger font size */
+  font-family: 'Open Sans', sans-serif; /* Use a different font for the header */
+  font-weight: 700; /* Bold font */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Make header span full width */
+  border-radius: 15px 15px 0 0; /* Rounded corners for the top */
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(45deg, #ff7eb3, #ff758c); /* Vibrant gradient */
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif; /* Updated font */
+  font-weight: 500;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #ff758c, #ff7eb3);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif; /* Use a different font for headings */
+  color: hsl(9, 100%, 30%);
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Paragraphs */
+p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin: 10px 0;
+  line-height: 1.8;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, hsl(210, 78%, 85%), hsl(180, 62%, 80%));
+  color: #2c3e50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Main Container */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  gap: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+  background-color: hsl(9, 100%, 20%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 2rem;
+  color: hsl(9, 100%, 30%);
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin: 10px 0;
+  line-height: 1.8;
+}

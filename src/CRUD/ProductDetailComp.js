@@ -3,12 +3,14 @@ import axios from 'axios'
 import EditIcon from '@mui/icons-material/Edit';
 import DeliveryDiningIcon from '@mui/icons-material/DeliveryDining';
 import AddIcon from '@mui/icons-material/Add';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 const ProductDetailComp = () => {
     const [products, setProducts] = useState([])
+    const location = useLocation()
+    
     useEffect(() => {
         fetchData()
-    }, [])
+    }, [location])
     const fetchData = () => {
         axios.get("http://localhost:8888/product").then((res) => {
             console.log(res.data)

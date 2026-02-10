@@ -27,7 +27,7 @@ const router = createBrowserRouter([
       { path: "myimages", element: <MyImagesComp /> },
       { path: "datalist", element: <DataListComp /> },
       { path: "addproduct", element: <AddProductComp /> },
-      { path: "update", element: <UpdateProductComp /> },
+      { path: "updateproduct/:id", element: <UpdateProductComp /> },
       { path: "productdetail", element: <ProductDetailComp /> },
       { path: "formval", element: <FormValComp /> },
       { path: "virtualDOM", element: <VirtualDOMComp /> },

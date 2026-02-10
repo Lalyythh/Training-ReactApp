@@ -36,7 +36,7 @@ const UpdateProductComp = () => {
         setProducts(res.data)
       })
       .catch((error) => {});
-  }, []);
+  }, [id]);
   return (
     <div>
       <h2>This is UpdateProductComp</h2>

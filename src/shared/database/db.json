@@ -3,7 +3,7 @@
     {
       "id": "1",
       "pname": "Laptop",
-      "pprice": 55000,
+      "pprice": "55000",
       "pcompany": "HP"
     },
     {
@@ -35,12 +35,6 @@
       "pname": "Iphone",
       "pprice": "150000",
       "pcompany": "Apple"
-    },
-    {
-      "id": "ba3a",
-      "pname": "Iwatch",
-      "pprice": "20000",
-      "pcompany": "apple"
     }
   ],
   "users": [
@@ -53,6 +47,13 @@
       "id": "2",
       "uid": "king@gmail.com",
       "upassword": "king@123"
+    },
+    {
+      "id": "1770744651214",
+      "fname": "Lalith",
+      "lname": "Kishore",
+      "uid": "lalith.kishore@gmail.com",
+      "upassword": "lalith@123"
     }
   ]
 }

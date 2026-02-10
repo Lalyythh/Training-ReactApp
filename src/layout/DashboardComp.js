@@ -90,7 +90,7 @@ const DashboardComp = () => {
               Add Product
             </button>
           </Link>
-          <Link to="update">
+          {/*<Link to="update">
             <button
               style={buttonStyle}
               onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
@@ -98,7 +98,7 @@ const DashboardComp = () => {
             >
               Update Product
             </button>
-          </Link>
+          </Link>*/}
           <Link to="productdetail">
             <button
               style={buttonStyle}

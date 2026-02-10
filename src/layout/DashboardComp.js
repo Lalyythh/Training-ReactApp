@@ -1,50 +1,48 @@
 import React from 'react';
-import { useSelector, useDispatch } from 'react-redux';
-import { setUser, clearUser } from '../Redux/actions/userActions';
-import { Outlet } from 'react-router-dom';
-import NAvComp from './NAvComp';
+import { Link, Outlet } from 'react-router-dom';
 
 const DashboardComp = () => {
-  const user = useSelector((state) => state.user.user); // Access user from Redux state
-  const dispatch = useDispatch();
-
-  const handleLogin = () => {
-    const userData = { name: 'Lalith Kishore', email: 'lalith.kishore@changepond.com' };
-    dispatch(setUser(userData)); // Set user data
-  };
-
-  const handleLogout = () => {
-    dispatch(clearUser()); // Clear user data
-  };
-
   return (
     <div className="dashboard-container">
       <div className="card border-primary">
         {/* Header Section */}
         <div className="card-header border-primary">
-          <NAvComp />
+          <h2>Dashboard</h2>
+        </div>
+
+        {/* Navigation Buttons */}
+        <div className="dashboard-navigation">
+          <Link to="myimages">
+            <button className="btn btn-primary">My Images</button>
+          </Link>
+          <Link to="datalist">
+            <button className="btn btn-primary">Data List</button>
+          </Link>
+          <Link to="addproduct">
+            <button className="btn btn-primary">Add Product</button>
+          </Link>
+          <Link to="update">
+            <button className="btn btn-primary">Update Product</button>
+          </Link>
+          <Link to="productdetail">
+            <button className="btn btn-primary">Product Detail</button>
+          </Link>
+          <Link to="formval">
+            <button className="btn btn-primary">Form Validation</button>
+          </Link>
+          <Link to="virtualDOM">
+            <button className="btn btn-primary">Virtual DOM</button>
+          </Link>
         </div>
 
         {/* Body Section */}
         <div className="card-body border-primary">
-          {user ? (
-            <div>
-              <h2>Welcome, {user.name}</h2>
-              <p>Email: {user.email}</p>
-              <button onClick={handleLogout}>Logout</button>
-            </div>
-          ) : (
-            <div>
-              <h2>Please log in</h2>
-              <button onClick={handleLogin}>Login</button>
-            </div>
-          )}
-          <Outlet />
+          <Outlet /> {/* Render child routes here */}
         </div>
 
         {/* Footer Section */}
         <div className="card-footer border-primary">
-          <p>© 2023 Dashboard Footer</p>
+          <p>Dashboard Footer</p>
         </div>
       </div>
     </div>

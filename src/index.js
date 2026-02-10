@@ -7,14 +7,13 @@ import { RouterProvider } from 'react-router-dom';
 import { Provider } from 'react-redux'; // Import Provider from react-redux
 import store from './Redux/store'; // Import your Redux store
 import 'bootstrap/dist/css/bootstrap.min.css';
-import App from './App';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
 root.render(
   <React.StrictMode>
-    <Provider store={store}> <App/>{/* Wrap the entire app with Provider */}
-      <RouterProvider router={router} />
+    <Provider store={store}> {/* Wrap the entire app with Provider */}
+      <RouterProvider router={router} /> {/* RouterProvider handles routing */}
     </Provider>
   </React.StrictMode>
 );

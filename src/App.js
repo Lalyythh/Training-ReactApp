@@ -1,4 +1,5 @@
 import './App.css';
+import { Link } from 'react-router-dom'; // Import Link for navigation
 import FunctionComp from './component/FunctionComp';
 import ClassComp from './component/ClassComp';
 import StateComp from './component/StateComp';
@@ -10,7 +11,7 @@ import ClickCounterComp from './component/ClickCounterComp';
 import ChangeImageComp from './task/ChangeImageComp';
 import CounterComp from './task/CounterComp';
 import FriendComp from './task/FriendComp';
-import SaranComp from './task/SaranComp';
+import SaranComp from './task/LalithComp';
 import ToggleImage from './task/ToggleImage';
 import ContextComp from './context/ContextComp'; // Correct import
 
@@ -21,6 +22,9 @@ function App() {
         <header className="App-header">
           <h1>Welcome You all in react app</h1>
         </header>
+        <Link to="/dashboard">
+          <button className="dashboard-button">Go to Dashboard</button>
+        </Link>
         <FunctionComp uname="Lalith Kishore" upost="Trainee" /><br />
         <ClassComp ename="Lalith" epost="Trainee" /><br />
         <StateComp /><br />

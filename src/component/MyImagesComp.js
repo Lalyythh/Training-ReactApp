@@ -1,21 +1,33 @@
 import React from "react";
-import Batman from "../shared/images/Batman.jpg"
-
-
+//import Batman from "../shared/images/Batman.jpg"
+//port Spiderman from "../shared/images/Spiderman.jpg"
+//import Ironman from "../shared/images/Ironman.jpg"
 import constData from "../shared/constant/constantfile";
 
 const MyImagesComp = () => {
-    return(
-        <div>
-        <h2>This is my Images Component</h2>
-        <img src={Batman} alt='Batman' height='400px' width='500px'/>
-        <img src={constData.Spiderman} alt='Spiderman' height='400px' width='500px'/>
-
-
-        </div>
-
-     )
-    
-}
-
+    const containerStyle = {
+      display: "flex",
+      justifyContent: "center",
+      alignItems: "center",
+      gap: "20px", // Space between images
+      flexWrap: "wrap", // Wrap images to the next line if needed
+      marginTop: "20px",
+    };
+  
+    const imageStyle = {
+      width: "150px", // Set a fixed width for images
+      height: "auto", // Maintain aspect ratio
+      borderRadius: "10px", // Optional: Add rounded corners
+      boxShadow: "0 4px 8px rgba(0, 0, 0, 0.2)", // Optional: Add shadow
+    };
+  
+    return (
+      <div style={containerStyle}>
+        <img src={constData.Batman} alt="Batman" style={imageStyle} />
+        <img src={constData.Spiderman} alt="Spiderman" style={imageStyle} />
+        <img src={constData.Ironman} alt="Ironman" style={imageStyle} />
+      </div>
+    );
+  };
+  
 export default MyImagesComp;

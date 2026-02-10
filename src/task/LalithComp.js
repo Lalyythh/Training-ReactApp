@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
 
 
-class SaranComp extends Component {
+class LalithComp extends Component {
     render() {
         const { fname, lname, email, contact, city } = this.props;
 
@@ -18,4 +18,4 @@ class SaranComp extends Component {
 }
 
 
-export default SaranComp;
+export default LalithComp;

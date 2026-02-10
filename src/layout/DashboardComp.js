@@ -2,36 +2,129 @@ import React from 'react';
 import { Link, Outlet } from 'react-router-dom';
 
 const DashboardComp = () => {
+  const containerStyle = {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: '20px',
+    backgroundColor: '#f8f9fa',
+    minHeight: '100vh',
+  };
+
+  const cardStyle = {
+    width: '80%',
+    maxWidth: '900px',
+    backgroundColor: '#ffffff',
+    borderRadius: '10px',
+    boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)',
+    overflow: 'hidden',
+  };
+
+  const headerStyle = {
+    backgroundColor: '#007bff',
+    color: '#ffffff',
+    padding: '20px',
+    textAlign: 'center',
+    fontSize: '1.5rem',
+    fontWeight: 'bold',
+  };
+
+  const navigationStyle = {
+    display: 'flex',
+    justifyContent: 'center',
+    flexWrap: 'wrap',
+    gap: '15px',
+    padding: '20px',
+  };
+
+  const buttonStyle = {
+    padding: '10px 20px',
+    fontSize: '1rem',
+    fontWeight: 'bold',
+    color: '#ffffff',
+    backgroundColor: '#007bff',
+    border: 'none',
+    borderRadius: '5px',
+    cursor: 'pointer',
+    transition: 'all 0.3s ease',
+  };
+
+  const buttonHoverStyle = {
+    backgroundColor: '#0056b3',
+  };
+
+  const footerStyle = {
+    backgroundColor: '#f1f1f1',
+    padding: '10px',
+    textAlign: 'center',
+    fontSize: '0.9rem',
+    color: '#6c757d',
+  };
+
   return (
-    <div className="dashboard-container">
-      <div className="card border-primary">
+    <div style={containerStyle}>
+      <div style={cardStyle}>
         {/* Header Section */}
-        <div className="card-header border-primary">
+        <div style={headerStyle}>
           <h2>Dashboard</h2>
         </div>
 
         {/* Navigation Buttons */}
-        <div className="dashboard-navigation">
+        <div style={navigationStyle}>
           <Link to="myimages">
-            <button className="btn btn-primary">My Images</button>
-          </Link>
-          <Link to="datalist">
-            <button className="btn btn-primary">Data List</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              My Images
+            </button>
           </Link>
           <Link to="addproduct">
-            <button className="btn btn-primary">Add Product</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              Add Product
+            </button>
           </Link>
           <Link to="update">
-            <button className="btn btn-primary">Update Product</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              Update Product
+            </button>
           </Link>
           <Link to="productdetail">
-            <button className="btn btn-primary">Product Detail</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              Product Detail
+            </button>
           </Link>
           <Link to="formval">
-            <button className="btn btn-primary">Form Validation</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              Form Validation
+            </button>
           </Link>
           <Link to="virtualDOM">
-            <button className="btn btn-primary">Virtual DOM</button>
+            <button
+              style={buttonStyle}
+              onMouseOver={(e) => (e.target.style.backgroundColor = buttonHoverStyle.backgroundColor)}
+              onMouseOut={(e) => (e.target.style.backgroundColor = buttonStyle.backgroundColor)}
+            >
+              Virtual DOM
+            </button>
           </Link>
         </div>
 
@@ -41,7 +134,7 @@ const DashboardComp = () => {
         </div>
 
         {/* Footer Section */}
-        <div className="card-footer border-primary">
+        <div style={footerStyle}>
           <p>Dashboard Footer</p>
         </div>
       </div>
